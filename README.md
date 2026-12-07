@@ -24,10 +24,10 @@ Before Nodo, I built the full API test suite of the [reservation platform](https
 
 ## Stack
 
-**Backend:** C# · .NET 8/10 · ASP.NET Core · Entity Framework Core · PostgreSQL · REST APIs
-**Testing:** xUnit · Testcontainers · Moq · Playwright · Vitest
-**Frontend:** TypeScript · Next.js · React
-**Infra:** Docker · GitHub Actions · Keycloak
+- **Backend:** C# · .NET 8/10 · ASP.NET Core · Entity Framework Core · PostgreSQL · REST APIs
+- **Testing:** xUnit · Testcontainers · Moq · Playwright · Vitest
+- **Frontend:** TypeScript · Next.js · React
+- **Infra:** Docker · GitHub Actions · Keycloak
 
 ---
 
