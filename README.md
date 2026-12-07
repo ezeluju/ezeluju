@@ -18,7 +18,13 @@ Most of my work lives in Nodo's private repositories, so here's a summary.
 - **Nodo gestión:** internal dashboard for clients, projects and team time, built with Next.js 15, React 19, PostgreSQL and Drizzle.
 - **Chatbot service:** designed the architecture and built the foundation of a .NET 10 service for WhatsApp, Instagram and Messenger, with per-client data isolation.
 
-Before Nodo, I built the full API test suite of the [reservation platform](https://github.com/urielpaul/reservation-platform) that later evolved into Hospeda.
+---
+
+## The reservation platform behind Hospeda
+
+Hospeda grew out of a [reservation platform](https://github.com/urielpaul/reservation-platform) our team built for a real cabin complex. I wrote most of its automated test suite, module by module: unit and integration tests against real PostgreSQL with Testcontainers, covering reservations (pricing, availability, real-time holds over SignalR, the state machine and payments), external calendar sync, authentication and tokens, push notifications, the audit log, statistics and clients.
+
+I measured branch coverage instead of line coverage, and the suite caught real bugs that had gone unnoticed, such as client deactivation never working and a database cascade that deleted a guest's reservations along with the guest.
 
 ---
 
